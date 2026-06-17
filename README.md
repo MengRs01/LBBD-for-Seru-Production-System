@@ -116,8 +116,4 @@ where `id = 1,...,5` denotes the replication index within each instance group.
 This seed design ensures that the five instances in each group are independent
 but reproducible under the stated parameter distributions.
 
-## Citation
 
-If you use these benchmark instances, please cite the corresponding paper:
-
-`Novel Formulation and Logic-Based Benders Decomposition for Seru Production`
